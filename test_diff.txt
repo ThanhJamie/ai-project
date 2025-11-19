@@ -1,0 +1,30 @@
+diff --git a/backend/main.py b/backend/main.py
+index 8b13789..e456789 100644
+--- a/backend/main.py
++++ b/backend/main.py
+@@ -10,6 +10,8 @@ from hardware import get_system_resources, suggest_model
+ # Configure logging
+ logging.basicConfig(level=logging.INFO)
+ logger = logging.getLogger(__name__)
++
++# TODO: Add authentication middleware
+ 
+ app = FastAPI(title="Privacy-Centric Code Review Assistant")
+ 
+@@ -25,6 +27,10 @@ app.add_middleware(
+ @app.on_event("startup")
+ def startup_db_client():
+     db.connect()
++    # Potential bug: What if connection fails?
++    # Should we retry?
+ 
+ class PRSubmission(BaseModel):
+     diff_text: str
+@@ -45,6 +51,7 @@ async def get_hardware_info():
+     """
+     resources = get_system_resources()
+     suggestion = suggest_model(resources)
++    # Security issue: Exposing too much system info?
+     return {
+         "resources": resources,
+         "suggested_model": suggestion
