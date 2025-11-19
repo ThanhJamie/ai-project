@@ -9,7 +9,7 @@
   --success-color: #40c057;
   --warning-color: #fab005;
   --error-color: #fa5252;
-  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-mono: "JetBrains Mono", "Fira Code", monospace;
 }
 
 body {
@@ -51,7 +51,8 @@ header h1 {
   gap: 2rem;
 }
 
-.hardware-info, .model-selection {
+.hardware-info,
+.model-selection {
   background-color: var(--card-bg);
   padding: 1.5rem;
   border-radius: 8px;
@@ -236,9 +237,18 @@ button:disabled {
   font-size: 0.8rem;
 }
 
-.bug .comment-type { background-color: rgba(250, 82, 82, 0.2); color: var(--error-color); }
-.security .comment-type { background-color: rgba(250, 176, 5, 0.2); color: var(--warning-color); }
-.style .comment-type { background-color: rgba(64, 192, 87, 0.2); color: var(--success-color); }
+.bug .comment-type {
+  background-color: rgba(250, 82, 82, 0.2);
+  color: var(--error-color);
+}
+.security .comment-type {
+  background-color: rgba(250, 176, 5, 0.2);
+  color: var(--warning-color);
+}
+.style .comment-type {
+  background-color: rgba(64, 192, 87, 0.2);
+  color: var(--success-color);
+}
 
 .loading {
   text-align: center;
@@ -256,8 +266,12 @@ button:disabled {
 }
 
 @keyframes spin {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
 }
 
 .reset-btn {
@@ -272,11 +286,19 @@ button:disabled {
 
 /* Animations */
 @keyframes fadeIn {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: translateY(0); }
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
-.home-container, .input-form-container, .result-view {
+.home-container,
+.input-form-container,
+.result-view {
   animation: fadeIn 0.4s ease-out;
 }
 
@@ -285,16 +307,16 @@ button:disabled {
   .app-container {
     padding: 1rem;
   }
-  
+
   header h1 {
     font-size: 1.5rem;
   }
-  
+
   .input-tabs {
     flex-direction: column;
     gap: 0.5rem;
   }
-  
+
   .tab-btn {
     width: 100%;
     text-align: center;

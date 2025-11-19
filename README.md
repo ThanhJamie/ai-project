@@ -5,6 +5,7 @@ A local-first, privacy-focused code review assistant powered by Ollama and local
 ## 🚀 Getting Started
 
 ### Prerequisites
+
 - Docker & Docker Compose
 - Ollama (installed locally)
 - Node.js & npm
@@ -13,6 +14,7 @@ A local-first, privacy-focused code review assistant powered by Ollama and local
 ### Running with Docker Compose (Recommended)
 
 1.  **Start the services**:
+
     ```bash
     docker compose up --build
     ```
@@ -25,6 +27,7 @@ A local-first, privacy-focused code review assistant powered by Ollama and local
 ### Local Development
 
 #### Backend
+
 1.  Navigate to `backend/`:
     ```bash
     cd backend
@@ -39,6 +42,7 @@ A local-first, privacy-focused code review assistant powered by Ollama and local
     ```
 
 #### Frontend
+
 1.  Navigate to `frontend/`:
     ```bash
     cd frontend

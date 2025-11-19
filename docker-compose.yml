@@ -1,4 +1,4 @@
-version: '3.8'
+version: "3.8"
 
 services:
   ollama:
@@ -6,7 +6,7 @@ services:
     volumes:
       - ollama_data:/root/.ollama
     ports:
-      - "11435:11434"  # Changed host port to 11435 to avoid conflict with local Ollama
+      - "11435:11434" # Changed host port to 11435 to avoid conflict with local Ollama
     # deploy:
     #   resources:
     #     reservations:
@@ -22,7 +22,7 @@ services:
     volumes:
       - mongodb_data:/data/db
     ports:
-      - "27018:27017"  # Changed host port to 27018 to avoid conflict with local MongoDB
+      - "27018:27017" # Changed host port to 27018 to avoid conflict with local MongoDB
     networks:
       - app-network
 
